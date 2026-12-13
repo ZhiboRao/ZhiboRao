@@ -49,13 +49,13 @@ Total coding time: [![wakatime](https://wakatime.com/badge/user/51ec5ec7-4742-42
 <!--START_SECTION:waka-->
 
 ```txt
-From: 04 December 2026 - To: 11 December 2026
+From: 05 December 2026 - To: 12 December 2026
 
-Other        37 hrs 18 mins        ████████████████████░░░░░   80.18 %
-Markdown     4 hrs 55 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.60 %
-JavaScript   2 hrs 11 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.69 %
-Python       1 hr 23 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.00 %
-Bash         23 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.84 %
+Other        37 hrs 10 mins        ████████████████████▓░░░░   82.73 %
+Markdown     3 hrs 41 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 %
+JavaScript   2 hrs 11 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.86 %
+Python       1 hr 15 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.82 %
+Bash         21 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.80 %
 ```
 
 <!--END_SECTION:waka-->
